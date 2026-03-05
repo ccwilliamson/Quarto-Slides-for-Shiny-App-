@@ -1,0 +1,17 @@
+---
+title: "Shiny App for Endicott College Laboratory Instrument Scheduling"
+author: "Cecelia Williamson"
+format: 
+  revealjs: 
+    transition: slide
+---
+```{r}
+#|label: setup
+
+library(tidyverse)
+library(gt)
+library(readxl)
+theme_set(theme_minimal())
+```
+
+##{background-image="labBackground.jpeg"}
